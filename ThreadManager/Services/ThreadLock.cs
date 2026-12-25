@@ -39,6 +39,7 @@ public static class ThreadLock
         {
             int id = i + 1;
             threads[i] = new Thread(() => ThreadTask(id));
+            threads[i].Start();
         }
 
         foreach (Thread t in threads)

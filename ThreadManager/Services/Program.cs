@@ -31,7 +31,8 @@ public class Program
 
         for (int i = 0; i < threads.Length; i++)
         {
-            threads[i] = new Thread((() => ThreadManager(i + 1)));
+            int id = i + 1;
+            threads[i] = new Thread(() => ThreadManager(id));
             
             threads[i].Start();
         }
